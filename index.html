@@ -84,7 +84,39 @@ span[data-feel]{display:inline-block}
 @keyframes drift414{0%,100%{opacity:.45;transform:translateY(2px) scale(.84)}55%{opacity:1;transform:translateY(-4px) scale(1)}}
 @keyframes bounce414{0%,100%{transform:translateY(3px) rotate(10deg)}45%{transform:translateY(-12px) rotate(-14deg)}}
 @media(prefers-reduced-motion:reduce){.pet-stage .pet-track{left:calc((100% - var(--size))/2)}}
-</style><title>🎄 華語冒險島 4.15</title><style>*{box-sizing:border-box}body{margin:0;background:#edf3ef;color:#173d32;font:18px system-ui,sans-serif}main{max-width:680px;margin:auto;padding:18px}header{padding:12px 0}h1{font-size:29px;margin:0}h2{font-size:23px;line-height:1.6}small{color:#52665d}section{background:white;padding:22px;border-radius:20px;box-shadow:0 4px 24px #173d3210}button,select{font:inherit;width:100%;padding:13px;border:1px solid #b6c8be;border-radius:12px;background:white;color:inherit;margin:6px 0;text-align:left}button.primary{background:#17634c;color:white;text-align:center}button:disabled{opacity:.7}button.good{background:#d1f1dc}button.bad{background:#f9d9d9}button.selected{border:2px solid #17634c;background:#e5f2ea}label{display:block;margin:10px 0}progress{width:100%;accent-color:#17634c}pre{white-space:pre-wrap;font:inherit;background:#f7f7f5;border:1px solid #ccc;padding:16px;border-radius:10px;line-height:1.8}svg{width:100%;max-height:240px;font-size:14px;fill:#222} [hidden]{display:none!important}.row{display:flex;gap:8px}.row>*{flex:1}body{background:linear-gradient(160deg,#d9f4e8,#e9efff);min-height:100vh}header{background:#164e63;color:white;border-radius:24px;padding:22px;margin-bottom:16px}header small{color:#d5f5ef}section{border:2px solid #dce8e5}button{box-shadow:0 3px 0 #dce8e5;cursor:pointer}button.primary{background:#087f68;box-shadow:0 4px 0 #065b4b}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.stat{background:#eff9f4;border-radius:14px;padding:12px;text-align:center;font-size:14px}.stat b{display:block;font-size:24px}.hero{background:#fff2cb;border-radius:18px;padding:18px;margin-bottom:12px}.hero strong{font-size:24px}input{font:inherit;width:100%;padding:12px;border:1px solid #abc;border-radius:12px}.confetti{animation:pop .35s ease}@keyframes pop{50%{transform:scale(1.04)}} .stats{display:flex;flex-wrap:wrap}.stat{flex:1;min-width:75px}button{animation:none}body{background:#e8f1e9;background:linear-gradient(150deg,#e8f1e9,#fff4df);color:#173e30}header{background:#164c39;border:2px solid #d6b15b;box-shadow:0 5px 0 #a52536}header small{color:#fff1c6}section{border-color:#d6b15b}button.primary{background:#a52536;box-shadow:0 4px 0 #721927}button.selected{border-color:#a52536}progress{accent-color:#a52536}.hero{background:#fff1d0;border:1px solid #d6b15b}.stat{background:#f0f7ef}.xmas{background:#164c39;color:#fff8e6;border:2px solid #d6b15b;border-radius:18px;padding:16px;text-align:center;margin:12px 0}.santa{font-size:76px;line-height:1.2;animation:santa-in .65s ease-out both}@keyframes santa-in{from{transform:translateY(24px) scale(.7);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}@media(prefers-reduced-motion:reduce){.santa,.confetti{animation:none}}.treasure-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.treasure-grid div{background:#fff1d0;border:1px solid #d6b15b;border-radius:12px;text-align:center;padding:8px 0;font-size:26px}.puzzle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;max-width:420px;margin:auto}.tile43{aspect-ratio:1;min-height:75px;margin:0;padding:0;text-align:center;background-size:300% 300%;background-color:#e5eadf;border:2px solid #d6b15b;border-radius:4px;box-shadow:none;font-size:30px}.tile43:disabled{opacity:1}.tile43.picked43{outline:3px solid #a52536;outline-offset:-4px}</style><main><header><h1>🎄 華語冒險島 4.15</h1><small>TOCFL A1–A2 · 1,920 題 · Pet Care Adventure</small><select id="lang" aria-label="Language"><option value="zh">繁體中文</option><option value="vi">Tiếng Việt</option><option value="id">Bahasa Indonesia</option><option value="ru">Русский</option></select></header><section id="app"></section></main><script>if(!Array.prototype.includes){Array.prototype.includes=function(x){return this.indexOf(x)!==-1;};}if(!Array.from){Array.from=function(x){var a=[];if(x.forEach)x.forEach(function(v){a.push(v);});else for(var i=0;i<x.length;i++)a.push(x[i]);return a;};}if(!window.Set){window.Set=function(a){this.a=(a||[]).slice();};Set.prototype.has=function(v){return this.a.indexOf(v)!==-1;};Set.prototype.add=function(v){if(!this.has(v))this.a.push(v);return this;};Set.prototype.delete=function(v){var i=this.a.indexOf(v);if(i>=0)this.a.splice(i,1);return i>=0;};Set.prototype.forEach=function(f){this.a.forEach(f);};}var __read = (this && this.__read) || function (o, n) {
+.pet-stage .leisure-scene{pointer-events:none;position:absolute;inset:0;display:none;z-index:1}
+.pet-stage[data-leisure] .leisure-scene{display:block}
+.pet-stage[data-leisure] .pet-track,.pet-stage[data-leisure] .pet-facing{animation-play-state:paused}
+.pet-stage[data-leisure] .pet-body{animation:leisure-watch 2.8s ease-in-out infinite}
+.pet-stage[data-leisure="stretch"] .pet-body{animation:leisure-stretch 3.4s ease-in-out infinite}
+.pet-stage[data-leisure="music"] .pet-body{animation:leisure-sway 1.3s ease-in-out infinite}
+.pet-stage[data-leisure="comic"] .pet-body{animation:leisure-read 2.4s ease-in-out infinite}
+.leisure-prop{position:absolute;display:block;top:26%;left:7%;width:23%;max-width:80px;height:38%;font:clamp(20px,6vw,42px)/1 system-ui;text-align:center;isolation:isolate}
+[data-prop-side="right"] .leisure-prop{left:auto;right:7%}
+.pet-stage .leisure-caption{position:absolute;z-index:2;bottom:1%;left:3%;right:3%;margin:0;line-height:1.2;text-align:center;font:600 12px/1.2 system-ui;color:#28483b;pointer-events:none}
+.house-stage .leisure-caption,.dex46 .leisure-caption{font-size:10px}
+[data-leisure="comic"] .leisure-prop,[data-leisure="tv"] .leisure-prop{height:auto;aspect-ratio:1.38;top:33%;box-sizing:border-box}
+[data-leisure="comic"] .leisure-prop{border:2px solid #77534b;border-radius:12% 12% 8% 8%;background:linear-gradient(90deg,#fff7df 48%,#c0a88a 50%,#fff6dd 53%);box-shadow:0 3px #cb6148;transform:rotate(-7deg)}
+[data-leisure="comic"] .leisure-prop:before,[data-leisure="comic"] .leisure-prop:after{content:'';position:absolute;top:16%;bottom:14%;width:32%;border:1px solid #735544;background:linear-gradient(150deg,#7dc8be 40%,#efd59d 41% 52%,#cb7c61 53% 70%,#ffedc1 71%)}
+[data-leisure="comic"] .leisure-prop:before{left:9%}
+[data-leisure="comic"] .leisure-prop:after{right:8%;transform-origin:left center;animation:leisure-page 3s ease-in-out infinite}
+[data-leisure="tv"] .leisure-prop{border:4px solid #42464a;border-bottom-width:7px;border-radius:14%;background:#b6ddd0;overflow:visible;box-shadow:inset 0 -5px #82b389}
+[data-leisure="tv"] .leisure-prop:after{content:'';position:absolute;left:25%;right:25%;bottom:-11px;border-bottom:3px solid #524a46}
+[data-leisure="tv"] .leisure-prop i{display:block;position:absolute;top:22%;left:12%;width:25%;height:34%;background:#e99f4e;border-radius:50%;animation:leisure-show 2.3s ease-in-out infinite alternate}
+[data-leisure="fireworks"] .leisure-prop{height:50%;top:10%}
+[data-leisure="fireworks"] .leisure-prop i{position:absolute;top:38%;left:46%;width:3px;height:3px;border-radius:50%;color:#ab4c67;box-shadow:0 -11px,8px -8px,11px 0,8px 8px,0 11px,-8px 8px,-11px 0,-8px -8px;animation:leisure-bloom 3.4s ease-out infinite}
+[data-leisure="fireworks"] .leisure-prop i:nth-child(2){left:72%;top:62%;color:#98621c;animation-delay:-1.4s}
+[data-leisure="fireworks"] .leisure-prop i:nth-child(3){left:24%;top:70%;color:#4f8895;animation-delay:-2.3s}
+[data-leisure="butterfly"] .leisure-prop,[data-leisure="clouds"] .leisure-prop,[data-leisure="music"] .leisure-prop{animation:leisure-float 3.2s ease-in-out infinite}
+@keyframes leisure-bloom{0%{transform:translateY(6px) scale(.14);opacity:0}25%{opacity:.9}76%,100%{transform:translateY(0) scale(1);opacity:0}}
+@keyframes leisure-page{0%,57%,100%{transform:scaleX(1)}76%{transform:scaleX(-.65)}}
+@keyframes leisure-show{to{left:60%;transform:translateY(4px)}}
+@keyframes leisure-float{50%{transform:translate(5px,-5px) rotate(5deg)}}
+@keyframes leisure-watch{50%{transform:translateY(-2px) rotate(-2deg)}}
+@keyframes leisure-read{55%{transform:rotate(3deg) translateY(2px)}}
+@keyframes leisure-stretch{45%,57%{transform:scale(1.04,.94) rotate(-3deg)}}
+@keyframes leisure-sway{25%{transform:rotate(3deg)}75%{transform:rotate(-3deg)}}
+</style><title>🎄 華語冒險島 4.16</title><style>*{box-sizing:border-box}body{margin:0;background:#edf3ef;color:#173d32;font:18px system-ui,sans-serif}main{max-width:680px;margin:auto;padding:18px}header{padding:12px 0}h1{font-size:29px;margin:0}h2{font-size:23px;line-height:1.6}small{color:#52665d}section{background:white;padding:22px;border-radius:20px;box-shadow:0 4px 24px #173d3210}button,select{font:inherit;width:100%;padding:13px;border:1px solid #b6c8be;border-radius:12px;background:white;color:inherit;margin:6px 0;text-align:left}button.primary{background:#17634c;color:white;text-align:center}button:disabled{opacity:.7}button.good{background:#d1f1dc}button.bad{background:#f9d9d9}button.selected{border:2px solid #17634c;background:#e5f2ea}label{display:block;margin:10px 0}progress{width:100%;accent-color:#17634c}pre{white-space:pre-wrap;font:inherit;background:#f7f7f5;border:1px solid #ccc;padding:16px;border-radius:10px;line-height:1.8}svg{width:100%;max-height:240px;font-size:14px;fill:#222} [hidden]{display:none!important}.row{display:flex;gap:8px}.row>*{flex:1}body{background:linear-gradient(160deg,#d9f4e8,#e9efff);min-height:100vh}header{background:#164e63;color:white;border-radius:24px;padding:22px;margin-bottom:16px}header small{color:#d5f5ef}section{border:2px solid #dce8e5}button{box-shadow:0 3px 0 #dce8e5;cursor:pointer}button.primary{background:#087f68;box-shadow:0 4px 0 #065b4b}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.stat{background:#eff9f4;border-radius:14px;padding:12px;text-align:center;font-size:14px}.stat b{display:block;font-size:24px}.hero{background:#fff2cb;border-radius:18px;padding:18px;margin-bottom:12px}.hero strong{font-size:24px}input{font:inherit;width:100%;padding:12px;border:1px solid #abc;border-radius:12px}.confetti{animation:pop .35s ease}@keyframes pop{50%{transform:scale(1.04)}} .stats{display:flex;flex-wrap:wrap}.stat{flex:1;min-width:75px}button{animation:none}body{background:#e8f1e9;background:linear-gradient(150deg,#e8f1e9,#fff4df);color:#173e30}header{background:#164c39;border:2px solid #d6b15b;box-shadow:0 5px 0 #a52536}header small{color:#fff1c6}section{border-color:#d6b15b}button.primary{background:#a52536;box-shadow:0 4px 0 #721927}button.selected{border-color:#a52536}progress{accent-color:#a52536}.hero{background:#fff1d0;border:1px solid #d6b15b}.stat{background:#f0f7ef}.xmas{background:#164c39;color:#fff8e6;border:2px solid #d6b15b;border-radius:18px;padding:16px;text-align:center;margin:12px 0}.santa{font-size:76px;line-height:1.2;animation:santa-in .65s ease-out both}@keyframes santa-in{from{transform:translateY(24px) scale(.7);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}@media(prefers-reduced-motion:reduce){.santa,.confetti{animation:none}}.treasure-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.treasure-grid div{background:#fff1d0;border:1px solid #d6b15b;border-radius:12px;text-align:center;padding:8px 0;font-size:26px}.puzzle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;max-width:420px;margin:auto}.tile43{aspect-ratio:1;min-height:75px;margin:0;padding:0;text-align:center;background-size:300% 300%;background-color:#e5eadf;border:2px solid #d6b15b;border-radius:4px;box-shadow:none;font-size:30px}.tile43:disabled{opacity:1}.tile43.picked43{outline:3px solid #a52536;outline-offset:-4px}</style><main><header><h1>🎄 華語冒險島 4.16</h1><small>TOCFL A1–A2 · 1,920 題 · Pet Care Adventure</small><select id="lang" aria-label="Language"><option value="zh">繁體中文</option><option value="vi">Tiếng Việt</option><option value="id">Bahasa Indonesia</option><option value="ru">Русский</option></select></header><section id="app"></section></main><script>if(!Array.prototype.includes){Array.prototype.includes=function(x){return this.indexOf(x)!==-1;};}if(!Array.from){Array.from=function(x){var a=[];if(x.forEach)x.forEach(function(v){a.push(v);});else for(var i=0;i<x.length;i++)a.push(x[i]);return a;};}if(!window.Set){window.Set=function(a){this.a=(a||[]).slice();};Set.prototype.has=function(v){return this.a.indexOf(v)!==-1;};Set.prototype.add=function(v){if(!this.has(v))this.a.push(v);return this;};Set.prototype.delete=function(v){var i=this.a.indexOf(v);if(i>=0)this.a.splice(i,1);return i>=0;};Set.prototype.forEach=function(f){this.a.forEach(f);};}var __read = (this && this.__read) || function (o, n) {
     var m = typeof Symbol === "function" && o[Symbol.iterator];
     if (!m) return o;
     var i = m.call(o), r, ar = [], e;
@@ -407,6 +439,54 @@ function react50(p,action,now){
  p.sleepUntil=action==='sleep'?now+300000:0;
 }
 
+var leisureNames={
+ comic:['看漫畫','Đọc truyện tranh','Membaca komik','Читает комикс'],
+ tv:['看電視','Xem tivi','Menonton TV','Смотрит телевизор'],
+ fireworks:['看煙火','Ngắm pháo hoa','Menonton kembang api','Любуется фейерверком'],
+ butterfly:['看蝴蝶','Ngắm bướm','Mengamati kupu-kupu','Наблюдает за бабочкой'],
+ music:['聽音樂','Nghe nhạc','Mendengarkan musik','Слушает музыку'],
+ stretch:['伸懶腰','Vươn vai','Meregangkan badan','Потягивается'],
+ clouds:['看雲','Ngắm mây','Mengamati awan','Смотрит на облака']
+};
+function petLeisure(stage,track){
+ var scene=text44('div','',stage);scene.className='leisure-scene';scene.setAttribute('aria-hidden','true');
+ var prop=text44('span','',scene);prop.className='leisure-prop';
+ var caption=text44('small','',stage);caption.className='leisure-caption';
+ var symbols={butterfly:'🦋',music:'🎵',clouds:'☁️',stretch:'✧'};
+ var bag=[],previous='',current='',until=0;
+ function walkUntil(now){return now+8000+Math.random()*10000;}
+ var due=walkUntil(Date.now());
+ function stop(){
+  current='';stage.removeAttribute('data-leisure');prop.textContent='';caption.textContent='';
+ }
+ function choose(){
+  if(!bag.length){
+   bag=mix(Object.keys(leisureNames));
+   if(bag[bag.length-1]===previous){var first=bag[0];bag[0]=previous;bag[bag.length-1]=first;}
+  }
+  return bag.pop();
+ }
+ return function(now,busy){
+  if(busy||document.hidden){if(current)stop();due=walkUntil(now);return;}
+  if(current){
+   if(now>=until){stop();due=walkUntil(now);}
+   return;
+  }
+  if(now<due)return;
+  current=choose();previous=current;until=now+6000+Math.random()*4000;
+  var rect=track.getBoundingClientRect(),frame=stage.getBoundingClientRect();
+  stage.dataset.propSide=rect.left+rect.width/2<frame.left+frame.width/2?'right':'left';
+  stage.dataset.leisure=current;
+  prop.textContent=symbols[current]||'';
+  if(current==='fireworks'){
+   for(var i=0;i<3;i++)text44('i','',prop);
+  }else if(current==='comic'||current==='tv'){
+   text44('i','',prop);
+  }
+  caption.textContent=leisureNames[current][['zh','vi','id','ru'].indexOf(lang.value)];
+ };
+}
+
 function animalMotion(image,mode,kind){
  var stage=document.createElement('div');
  stage.className='pet-stage'+(mode==='house'?' house-stage':'');
@@ -422,12 +502,14 @@ function animalMotion(image,mode,kind){
  var body=text44('div','',facing);body.className='pet-body';body.appendChild(image);
  var effect=text44('span','',track);effect.className='pet-effect';effect.setAttribute('aria-hidden','true');
  var signs={pet:'✋',hug:'💕',ball:'⚽',talk:'💬',walk:gait==='swim'?'🫧':'🐾',sleep:'Zzz',gift:'🌼',snack:'🍪',feed:'🍎',play:'⚽',wash:'🫧'};
+ var leisure=petLeisure(stage,track);
  var timer=0,signature='';
  return function(p){
   var now=Date.now(),sleeping=p.sleepUntil>now;
   var end=sleeping?p.sleepUntil:(p.reactionAt||0)+3000;
   var action=sleeping?'sleep':(end>now?p.motionAction:'');
   var key=action?action+end:'';
+  leisure(now,!!action);
   if(key===signature)return;
   signature=key;clearTimeout(timer);
   if(!action){stage.removeAttribute('data-action');effect.textContent='';return;}
@@ -512,7 +594,7 @@ if(!p.stage)return;emotions50(panel,'active',p.kind,panel.querySelector('img'));
 
 var activePuzzle=0,activePool=null;
 function updateHeader(){
- var code=lang.value, title='🎄 '+tr('華語冒險島')+' 4.15';
+ var code=lang.value, title='🎄 '+tr('華語冒險島')+' 4.16';
  document.documentElement.lang=code==='zh'?'zh-Hant':code;
  document.title=title;document.querySelector('header h1').textContent=title;
  document.querySelector('header small').textContent='TOCFL A1–A2 · '+bank.length+' '+t(22);
