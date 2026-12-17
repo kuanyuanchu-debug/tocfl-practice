@@ -1,4 +1,4 @@
-var CACHE='tocfl418-v3';
+var CACHE='tocfl419-v1';
 self.addEventListener('install',function(e){
  e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(['./index.html','./manifest.webmanifest','./icon.png','./icon512.png']);}).then(function(){return self.skipWaiting();}));
 });
@@ -9,7 +9,7 @@ self.addEventListener('activate',function(e){
   for(var name of old){
    var past=await caches.open(name);
    for(var req of await past.keys()){
-    if(/\/wildlife411\/|\/audio\/\d+\.mp3|\/tw417-\d+\.js/.test(req.url)&&!(await cache.match(req))){
+    if(/\/wildlife(?:411|419)\/|\/audio\/\d+\.mp3|\/tw417-\d+\.js/.test(req.url)&&!(await cache.match(req))){
      var saved=await past.match(req);if(saved)await cache.put(req,saved);
     }
    }
@@ -36,7 +36,7 @@ self.addEventListener('fetch',function(e){
   var c=await caches.open(CACHE),cached=await c.match(req);
   if(cached)return cached;
   var res=await fetch(req);
-  if(res.ok&&/\/wildlife411\//.test(u.pathname))await c.put(req,res.clone());
+  if(res.ok&&/\/wildlife(?:411|419)\//.test(u.pathname))await c.put(req,res.clone());
   return res;
  })());
 });
