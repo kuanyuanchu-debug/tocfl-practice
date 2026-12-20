@@ -1,4 +1,4 @@
-var CACHE='tocfl419-v2';
+var CACHE='tocfl420-v1';
 self.addEventListener('install',function(e){
  e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(['./index.html','./manifest.webmanifest','./icon.png','./icon512.png']);}).then(function(){return self.skipWaiting();}));
 });
