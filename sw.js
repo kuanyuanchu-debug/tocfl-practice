@@ -1,4 +1,4 @@
-var CACHE='tocfl423-v1';
+var CACHE='tocfl425-v1';
 self.addEventListener('install',function(e){
  e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(['./index.html','./manifest.webmanifest','./icon.png','./icon512.png']);}).then(function(){return self.skipWaiting();}));
 });
@@ -22,6 +22,16 @@ self.addEventListener('fetch',function(e){
  var req=e.request,u=new URL(req.url);if(req.method!=='GET'||u.origin!==location.origin)return;
  if(req.mode==='navigate'){e.respondWith(fetch(req).catch(function(){return caches.match('./index.html');}));return;}
  var range=req.headers.get('Range');
+ if(range&&u.pathname.endsWith('/pictures-425.bin')){
+  var key=new Request(req.url+'?piece='+encodeURIComponent(range));
+  e.respondWith((async function(){
+   var cache=await caches.open(CACHE),hit=await cache.match(key);
+   if(hit)return new Response(hit.body,{status:206,headers:hit.headers});
+   var res=await fetch(req);
+   if(res.status===206){var copy=res.clone();await cache.put(key,new Response(copy.body,{headers:copy.headers}));}
+   return res;
+  })());return;
+ }
  if(range){
   if(!/\/tw417-\d+\.js$/.test(u.pathname))return;
   e.respondWith((async function(){
@@ -36,7 +46,7 @@ self.addEventListener('fetch',function(e){
   var c=await caches.open(CACHE),cached=await c.match(req);
   if(cached)return cached;
   var res=await fetch(req);
-  if(res.ok&&/\/wildlife(?:411|419)\//.test(u.pathname))await c.put(req,res.clone());
+  if(res.ok&&/\/(?:wildlife(?:411|419)\/|art424-[123]\/|forest424\/|b1-424\.js$)/.test(u.pathname))await c.put(req,res.clone());
   return res;
  })());
 });
