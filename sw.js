@@ -1,4 +1,4 @@
-var CACHE='tocfl429-v1';
+var CACHE='tocfl430-v1';
 self.addEventListener('install',function(e){
  e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(['./index.html','./manifest.webmanifest','./icon.png','./icon512.png']);}).then(function(){return self.skipWaiting();}));
 });
@@ -22,7 +22,7 @@ self.addEventListener('fetch',function(e){
  var req=e.request,u=new URL(req.url);if(req.method!=='GET'||u.origin!==location.origin)return;
  if(req.mode==='navigate'){e.respondWith(fetch(req).catch(function(){return caches.match('./index.html');}));return;}
  var range=req.headers.get('Range');
- if(range&&u.pathname.endsWith('/pictures-429.bin')){
+ if(range&&u.pathname.endsWith('/pictures-430.bin')){
   var key=new Request(req.url+'?piece='+encodeURIComponent(range));
   e.respondWith((async function(){
    var cache=await caches.open(CACHE),hit=await cache.match(key);
